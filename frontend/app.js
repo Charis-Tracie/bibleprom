@@ -10,8 +10,8 @@ const moods = [
     { name: 'Tired', emoji: '😴', color: 'bg-gray-700 hover:bg-gray-600 border-gray-600 text-white' },
 ];
 
-// API Configuration
-const API_URL = 'http://localhost:3000/api/verse'; // Change this to your backend URL
+// To your Render backend URL:
+const API_URL = 'https://bibleprom.onrender.com';
 
 let currentMood = '';
 let userName = '';
